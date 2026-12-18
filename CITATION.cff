@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it using the metadata below."
+title: "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning"
+authors:
+  - name: "DeepSeek-AI"
+type: software
+license: MIT
+repository-code: "https://github.com/deepseek-ai/DeepSeek-R1"
+url: "https://arxiv.org/abs/2501.12948"
+preferred-citation:
+  type: article
+  title: "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning"
+  authors:
+    - name: "DeepSeek-AI"
+  year: 2025
+  url: "https://arxiv.org/abs/2501.12948"
+  identifiers:
+    - type: other
+      value: "arXiv:2501.12948"
